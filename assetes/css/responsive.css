@@ -1,0 +1,24 @@
+/* @media (min-width: 1440px) {
+  .container {
+    max-width: 1440px;
+    padding-right: 3rem;
+    padding-left: 3rem;
+}
+} */
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .search-box {
+        display: none; /* Mobile এ সার্চ বক্স হাইড করার জন্য */
+    }
+    .sidebar {
+        transform: translateX(-250px);
+    }
+    .sidebar.open {
+        transform: translateX(0);
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
